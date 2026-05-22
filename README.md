@@ -505,5 +505,5 @@ MIT
 ---
 
 **Last Updated**: January 2025  
-**Maintainer**: Your Team  
+**Maintainer**: Ishan Shrivastava  
 **Contributors**: Welcome!
