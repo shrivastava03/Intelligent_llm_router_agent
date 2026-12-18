@@ -163,8 +163,8 @@ Output: ClassificationResult(
 ### 1. Install Dependencies
 
 ```bash
-git clone https://github.com/your-org/llm-router-agent.git
-cd llm-router-agent
+git clone https://github.com/your-org/Intelligent_llm_router_agent.git
+cd Intelligent_llm_router_agent
 pip install -r requirements.txt
 ```
 
